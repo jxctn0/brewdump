@@ -1,3 +1,4 @@
+tap "photangralenphie/tap"
 tap "sikarugir-app/sikarugir", "https://github.com/Sikarugir-App/homebrew-sikarugir", trusted: true
 # ACME client
 brew "acme.sh"
@@ -24,7 +25,7 @@ brew "btop"
 # Object-file caching compiler wrapper
 brew "ccache"
 # Cross-platform make
-brew "cmake"
+brew "cmake", link: false
 # Container runtimes on MacOS (and Linux) with minimal setup
 brew "colima", restart_service: :changed
 # Pack, ship and run any application as a lightweight container
@@ -102,7 +103,7 @@ brew "ripgrep"
 # Utility that provides fast incremental file transfer
 brew "rsync"
 # Display and control your Android device
-brew "scrcpy"
+brew "scrcpy", link: false
 # Cross-shell prompt for astronauts
 brew "starship"
 # Easiest, most secure way to use WireGuard and 2FA
@@ -131,7 +132,7 @@ cask "arduino-ide"
 cask "beeper"
 # Tool to customise input devices and automate computer systems
 cask "bettertouchtool"
-# Desktop password and login vault
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
 # Voice and text chat software
 cask "discord"
@@ -159,6 +160,8 @@ cask "localsend"
 cask "mist"
 # Music tagger
 cask "musicbrainz-picard"
+# Media library app for browsing and watching movies and TV shows
+cask "photangralenphie/tap/mymedia", trusted: true
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
 # Local-first alternative to Logitech Options+ for HID++ devices
